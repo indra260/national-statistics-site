@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan in Numbers — a statistical portrait of Japan</title>
+<meta name="description" content="Japan's official statistics in plain language: population, economy, land and climate, every figure with its source and year.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/index.html"><span class="disc"></span><span><strong>Japan in Numbers</strong><small>Nihon no tokei</small></span></a>
+  <nav class="main">
+    <a href="/index.html" aria-current="page">Overview</a>
+    <a href="/people.html">People</a>
+    <a href="/economy.html">Economy</a>
+    <a href="/land.html">Land &amp; Climate</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Japan, counted. <span class="jp">日本を数字で読む</span></h1>
+    <p class="lede">A statistical portrait of Japan built only from official figures — the census,
+    the ministries and the agencies that measure the country. Every number on this site names
+    its source and its year, so you can check it the way we did.</p>
+  </section>
+
+  <section class="stat-grid" aria-label="Headline figures">
+    <div class="stat-card">
+      <div class="num">126,146,099</div>
+      <div class="cap">people counted in the 2020 census — down from a 2010 peak of 128.06 million</div>
+      <div class="src">Statistics Bureau of Japan, Population Census 2020</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">28.6%</div>
+      <div class="cap">of the population is 65 or older — the highest share of any country</div>
+      <div class="src">Statistics Bureau of Japan, 2020 Census</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">US$4.21 trillion</div>
+      <div class="cap">nominal GDP in 2023, about US$33,767 per person</div>
+      <div class="src">World Bank, 2023</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">29,751 km</div>
+      <div class="cap">of coastline around 14,125 islands, on 377,975 km² of land</div>
+      <div class="src">CIA World Factbook; Geospatial Information Authority of Japan</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>A century of population — rise, peak, gentle decline</h3>
+    <p>Japan's census count grew for ninety years, peaked at <strong>128.06 million in 2010</strong>,
+    and has eased down since. The 2020 census counted <strong>126,146,099</strong> people.
+    Start with the shape of that curve, then read the details on the People page.</p>
+    <div data-chart="census-line"></div>
+    <p class="src">Source: Statistics Bureau of Japan, Population Census 1920–2020. Values in millions.</p>
+  </section>
+
+  <section class="card">
+    <h3>The oldest population in the world</h3>
+    <div class="split">
+      <div data-chart="age-donut"></div>
+      <div>
+        <ul class="legend" data-legend="age"></ul>
+        <p>Median age is <strong>48.4 years</strong> (2020). Fewer than one in eight residents is a child,
+        and more than one in four is a pensioner — the arithmetic behind Japan's pension,
+        care and labour debates.</p>
+        <p class="src">Source: Statistics Bureau of Japan, 2020 Census.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Where Japan lives: the ten largest prefectures</h3>
+    <p>Greater Tokyo alone — Tokyo, Kanagawa, Saitama and Chiba — holds about <strong>36.9 million</strong>
+    people, nearly three in ten residents. The smallest prefecture, Tottori, holds 553,407.</p>
+    <div data-chart="prefecture-bars"></div>
+    <p class="src">Source: Statistics Bureau of Japan, 2020 Census.</p>
+  </section>
+
+  <div class="fact-strip">
+    <div class="fact"><strong>87.1 years</strong>life expectancy for women, 81.1 for men — MHLW life tables, 2023</div>
+    <div class="fact"><strong>1,611 hours</strong>worked per year on average — OECD, 2023 (corrected figure)</div>
+    <div class="fact"><strong>3,776 m</strong>Mount Fuji, the highest point in the country</div>
+    <div class="fact"><strong>15.8 °C</strong>Tokyo's annual mean temperature — JMA 1991–2020 normal (corrected)</div>
+  </div>
+
+  <h2>Explore the country by theme</h2>
+  <p class="sub">Four short reads, each built from the same official sources.</p>
+  <div class="stat-grid">
+    <div class="stat-card"><div class="cap"><a href="/people.html"><strong>People →</strong></a></div><div class="cap">Census history, ageing, life expectancy, households and the prefecture table.</div></div>
+    <div class="stat-card"><div class="cap"><a href="/economy.html"><strong>Economy →</strong></a></div><div class="cap">GDP and its sectors, trade in yen, the energy mix and working hours.</div></div>
+    <div class="stat-card"><div class="cap"><a href="/land.html"><strong>Land &amp; Climate →</strong></a></div><div class="cap">Islands, coastline, forests and what the weather normals really say.</div></div>
+  </div>
+</main>
+
+<footer class="site">
+  <nav>
+    <a href="/index.html">Overview</a><a href="/people.html">People</a><a href="/economy.html">Economy</a><a href="/land.html">Land &amp; Climate</a>
+  </nav>
+  Japan in Numbers is an independent statistical portrait. Figures are quoted from the
+  Statistics Bureau of Japan, MHLW, METI, JMA, the Cabinet Office, OECD and the World Bank,
+  each with its year, and are reproduced for explanation.
+</footer>
+
+<script type="module" src="/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — Japan in Numbers</title>
+<meta name="description" content="Japan's economy: GDP and sectors, trade, energy mix and working hours, from official statistics.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/index.html"><span class="disc"></span><span><strong>Japan in Numbers</strong><small>Nihon no tokei</small></span></a>
+  <nav class="main">
+    <a href="/index.html">Overview</a>
+    <a href="/people.html">People</a>
+    <a href="/economy.html" aria-current="page">Economy</a>
+    <a href="/land.html">Land &amp; Climate</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Economy</h1>
+    <p class="lede">A <strong>US$4.21 trillion</strong> economy (World Bank, 2023) that runs on services,
+    exports precision goods to the world, imports most of its energy — and still works some of the
+    longest hours in the rich world, though fewer than it used to.</p>
+  </section>
+
+  <section class="stat-grid" aria-label="Economy headline figures">
+    <div class="stat-card">
+      <div class="num">US$33,767</div>
+      <div class="cap">GDP per person, 2023</div>
+      <div class="src">World Bank, 2023</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">2.6%</div>
+      <div class="cap">average unemployment rate, 2023 — low, and stable for a decade</div>
+      <div class="src">Statistics Bureau of Japan, Labour Force Survey 2023</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">¥100.9 trillion</div>
+      <div class="cap">of exports in 2023 — past ¥100 trillion for the first time</div>
+      <div class="src">Ministry of Finance, trade statistics 2023</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">1,611 hours</div>
+      <div class="cap">worked per person per year, 2023 — the corrected OECD figure</div>
+      <div class="src">OECD.Stat, 2023</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>What the economy is made of</h3>
+    <div class="split">
+      <div data-chart="sector-donut"></div>
+      <div>
+        <ul class="legend" data-legend="sectors"></ul>
+        <p>Seven yen in ten of value added come from services — retail, health, finance, transport.
+        Manufacturing anchors the industry share: cars, machinery, electronics and steel.</p>
+        <p class="src">Source: Cabinet Office, national accounts (value added, 2023).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Trade in yen, 2023</h3>
+    <p>Exports of <strong>¥100.9 trillion</strong> against imports of <strong>¥110.2 trillion</strong> —
+    the gap is mostly energy: Japan imports nearly all of its oil and gas.</p>
+    <div data-chart="trade-bars"></div>
+    <p class="src">Source: Ministry of Finance, trade statistics, calendar 2023. Values in trillion yen.</p>
+  </section>
+
+  <section class="card">
+    <h3>Where the electricity comes from</h3>
+    <p>Gas and coal still generate about two-thirds of Japan's electricity. Renewables passed
+    one-fifth in FY2022; nuclear, once a third of supply, was 5.6%.</p>
+    <div data-chart="energy-bars"></div>
+    <p class="src">Source: METI / Agency for Natural Resources and Energy, electricity generation FY2022.</p>
+  </section>
+
+  <section class="card">
+    <h3>Working hours, compared</h3>
+    <p>The old image of endless overtime is fading: at <strong>1,611 hours a year</strong> (OECD, 2023),
+    the average Japanese worker now works fewer hours than the average American — though still
+    far more than the average German.</p>
+    <div data-chart="hours-bars"></div>
+    <p class="src">Source: OECD.Stat, average annual hours actually worked, 2023.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <nav>
+    <a href="/index.html">Overview</a><a href="/people.html">People</a><a href="/economy.html">Economy</a><a href="/land.html">Land &amp; Climate</a>
+  </nav>
+  Figures: World Bank and Cabinet Office (2023), Ministry of Finance (2023), METI (FY2022), OECD.Stat (2023).
+</footer>
+
+<script type="module" src="/site.js"></script>
+</body>
+</html>

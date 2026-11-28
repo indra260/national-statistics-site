@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People — Japan in Numbers</title>
+<meta name="description" content="Japan's population: census history, ageing, life expectancy, households and prefectures, from official statistics.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/index.html"><span class="disc"></span><span><strong>Japan in Numbers</strong><small>Nihon no tokei</small></span></a>
+  <nav class="main">
+    <a href="/index.html">Overview</a>
+    <a href="/people.html" aria-current="page">People</a>
+    <a href="/economy.html">Economy</a>
+    <a href="/land.html">Land &amp; Climate</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>People</h1>
+    <p class="lede">Japan counts everyone every five years, and has since 1920. The census is the
+    backbone of this page: <strong>126,146,099 people on 1 October 2020</strong>, in
+    <strong>55.7 million households</strong> averaging 2.21 people each.</p>
+  </section>
+
+  <section class="card">
+    <h3>The census century</h3>
+    <p>The population more than doubled between 1920 and 1990, flattened through the 2000s,
+    peaked in 2010 and is now falling by roughly half a million a year.</p>
+    <div data-chart="census-line"></div>
+    <p class="src">Source: Statistics Bureau of Japan, Population Census 1920–2020. Values in millions.</p>
+  </section>
+
+  <section class="card">
+    <h3>An ageing society, in one picture</h3>
+    <div class="split">
+      <div data-chart="age-donut"></div>
+      <div>
+        <ul class="legend" data-legend="age"></ul>
+        <p>Children are <strong>11.9%</strong> of the population; the over-65s are <strong>28.6%</strong> —
+        a share no other country reaches. Median age: <strong>48.4 years</strong>.</p>
+        <p class="src">Source: Statistics Bureau of Japan, 2020 Census.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>How long people live</h3>
+    <p>Life expectancy at birth keeps setting records: <strong>87.1 years for women</strong> and
+    <strong>81.1 years for men</strong> in the 2023 abridged life tables — among the highest ever
+    measured anywhere.</p>
+    <div data-chart="life-bars"></div>
+    <p class="src">Source: Ministry of Health, Labour and Welfare, abridged life tables 2023.</p>
+  </section>
+
+  <section class="card">
+    <h3>The ten largest prefectures</h3>
+    <p>Japan has <strong>47 prefectures</strong>. Tokyo's 14.0 million residents would make it a
+    mid-sized country on its own; the four capital-region prefectures together hold 36.9 million.</p>
+    <table class="data">
+      <thead><tr><th>Prefecture</th><th class="n">Population, 2020</th><th class="n">Share of Japan</th></tr></thead>
+      <tbody data-table="prefectures"></tbody>
+    </table>
+    <p class="src">Source: Statistics Bureau of Japan, 2020 Census. Smallest prefecture: Tottori, 553,407 people (0.4%).</p>
+  </section>
+
+  <div class="fact-strip">
+    <div class="fact"><strong>2.21 people</strong>per household on average, down from 3.41 in 1970</div>
+    <div class="fact"><strong>38.0 million</strong>people aged 65 or over — more than the whole population of Canada</div>
+    <div class="fact"><strong>1 in 8</strong>residents is under 15 — the smallest child share in the census series</div>
+  </div>
+</main>
+
+<footer class="site">
+  <nav>
+    <a href="/index.html">Overview</a><a href="/people.html">People</a><a href="/economy.html">Economy</a><a href="/land.html">Land &amp; Climate</a>
+  </nav>
+  Figures: Statistics Bureau of Japan (Population Census 2020) and MHLW (life tables 2023).
+</footer>
+
+<script type="module" src="/site.js"></script>
+</body>
+</html>
